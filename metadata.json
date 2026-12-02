@@ -1,0 +1,8 @@
+{
+  "name": "Ruang GTK — Pengisian Data & Kinerja",
+  "description": "Portal pengisian biodata kepegawaian, perencanaan kinerja (RHK), observasi kelas, pengembangan kompetensi, perilaku kerja BerAKHLAK, dan bukti dukung Guru dan Tenaga Kependidikan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
